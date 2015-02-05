@@ -7,9 +7,9 @@ Az adatmesterség
 [Hal Varian](http://freakonomics.com/2008/02/25/hal-varian-answers-your-questions/?_r=0#more-2345):
 >  If you are looking for a career where your services will be in high demand, you should find something where you provide a scarce, complementary service to something that is getting ubiquitous and cheap. So what’s getting ubiquitous and cheap? Data. And what is complementary to data? Analysis. So my recommendation is to take lots of courses about how to manipulate and analyze data: databases, machine learning, econometrics, statistics, visualization, and so on.
 
-- Data sciences vs data carpentry
+- Data science vs data carpentry
 - http://db.cs.berkeley.edu/papers/vast12-interview.pdf
-
+- http://db.cs.berkeley.edu/jmh/talks/MADSkills-vldb09.pdf
 
 Miért Python?
 -------------
