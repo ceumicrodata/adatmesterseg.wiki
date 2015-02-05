@@ -1,0 +1,32 @@
+ADATMESTERSÉG
+=============
+
+Rajk, 2014/15 II. félév
+12*90 perc
+
+Instruktorok
+------------
+Koren Miklós
+Zágoni Rita
+Divényi János
+Fekete Krisztián
+
+Értékelés
+---------
+Házi feladatok (rövid programozási feladatok minden héten)
+Kurzus végi beszámoló írása (Nem karaktert számolunk. 1-2 oldal szöveg a feladatról, program, néhány ábra)
+
+Részletes tematika
+------------------
+ 1. Bemutatkozás, motiváció, környezet telepítése
+ 2. Parancssor használata, python bevezetés
+ 3. Alapvető program struktúrák I.: ciklusok, döntési logikák, függvények
+ 4. Alapvető program struktúrák II.: modulok, osztályok, csomagok
+ 5. Változótípusok, alapvető műveletek
+ 6. Adat írás/olvasás, egyszerű szöveg mint adathalmaz
+ 7. Web scraping, web alapok, html
+ 8. Parszolás, json adatstruktúra, reguláris kifejezések bevezető
+ 9. Táblázat forma, csv, dataframe, relációs adatbázisok. Excel, mint táblázatkezelő UI.
+10. Adatmanipulálás pythonban: pandas I.
+11. Adatmanipulálás pythonban: pandas II.
+12. Vizualizáció
