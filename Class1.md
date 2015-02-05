@@ -67,10 +67,11 @@ Használt eszközök
 -----------------
 - **Python (Miniconda disztribúció)**: a lenti linket követve egyszerűen telepíthető bármilyen operációs rendszerre. Windows rendszerre installálva érdemes a telepítéskor feljövő "Advanced Options" ablakban kiikszelni a második lehetőséget ("Register Anaconda as my default Python 2.7"), mert összeakadásokat eredményezhet.
 - **parancsor** (Windowsban a powershell nevű eszközzel helyettesíthető, a Start menübe begépelve előjövő `powershell.exe`-re kell kattintani). Néhány egyszerűbb parancs, amit használtunk:
-    - `cd`: "change directory", navigálás a fájrendszerben. Pl. `cd c:/Windows` a C meghajtón található Windows mappába visz minket.
+    - `cd`: "change directory", navigálás a fájrendszerben. Pl. `cd c:/Windows` a C meghajtón található Windows mappába visz minket. Fontos, hogy bár alap beállításként a Windows a "\" jelet használja az elérési utakban (pl. `tanulas\rajk\adatmesterseg`), megérti a "/" jelet is ugyanerre a célra. A Unix rendszerek (Mac, Linux) viszont csak az utóbbit értik meg. Ezért érdemes mindig a "/" jelet használni: `tanulas/rajk/adatmesterseg`.
     - `cd ..`: a jelenlegi könyvtárból egy szintet fejjebb lép (relatív hivatkozás)
     - `pwd`: "print working directory", kiírja a könyvtárt, ahol jelenleg vagyunk. A parancssorból amúgy is látszik, de bizonyos programokon belül hasznos lehet.
     - `mkdir`: "make directory", létrehoz egy alkönyvtárat a jelenlegin belül, pl. `mkdir adatmesterseg` létrehozza az "adatmesterseg" nevű mappát a jelenlegin belül.
+    - `ls`: kilistázza az adott mappában található fájlokat, almappákat, stb.
     - `python`: Ha a python már telepítve van, elindítja a parancssoron belül.
     - `conda install`: Különböző python csomagok telepítése a Miniconda segítségével. Pl. `conda install ipython` telepíti az `ipython` csomagot.
 
