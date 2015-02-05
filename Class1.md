@@ -63,4 +63,4 @@ lower("FILENAME")
 
 Linkek
 ------
-- [Python miniconda](http://conda.pydata.org/miniconda.html)
+- [Python miniconda, 2.7](http://conda.pydata.org/miniconda.html)
