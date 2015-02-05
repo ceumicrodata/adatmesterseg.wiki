@@ -66,7 +66,7 @@ lower("FILENAME")
 Használt eszközök
 -----------------
 - **Python (Miniconda disztribúció)**: a lenti linket követve egyszerűen telepíthető bármilyen operációs rendszerre. Windows rendszerre installálva érdemes a telepítéskor feljövő "Advanced Options" ablakban kiikszelni a második lehetőséget ("Register Anaconda as my default Python 2.7"), mert összeakadásokat eredményezhet.
-- **parancsor** (Windowsban a powershell nevű eszközzel helyettesíthető, a Start menübe begépelve előjövő `powershell.exe`-re kell kattintani).
+- **parancsor** (Windowsban a PowerShell nevű eszközzel helyettesíthető, a Start menübe begépelve előjövő `powershell.exe`-re kell kattintani).
 
 Néhány egyszerűbb parancs
 --------------------------
