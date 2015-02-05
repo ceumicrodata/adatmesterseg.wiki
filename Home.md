@@ -31,3 +31,7 @@ Részletes tematika
  10. Adatmanipulálás pythonban: pandas I
  11. Adatmanipulálás pythonban: pandas II
  12. Vizualizáció
+
+Házi feladatok
+--------------
+- [Első házifeladat](Assignment1)
