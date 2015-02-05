@@ -1,7 +1,10 @@
+A programozó életérzés
+----------------------
+- http://blog.newrelic.com/2012/09/17/why-nerds-are-cool/
 
 Az adatmesterség
 ----------------
-Hal Varian:
+[Hal Varian](http://freakonomics.com/2008/02/25/hal-varian-answers-your-questions/?_r=0#more-2345):
 >  If you are looking for a career where your services will be in high demand, you should find something where you provide a scarce, complementary service to something that is getting ubiquitous and cheap. So what’s getting ubiquitous and cheap? Data. And what is complementary to data? Analysis. So my recommendation is to take lots of courses about how to manipulate and analyze data: databases, machine learning, econometrics, statistics, visualization, and so on.
 
 - Data sciences vs data carpentry
