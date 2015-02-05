@@ -60,3 +60,7 @@ rather than
 ````python
 lower("FILENAME")
 ````
+
+Linkek
+------
+- [Python miniconda](http://conda.pydata.org/miniconda.html)
