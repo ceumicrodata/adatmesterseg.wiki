@@ -2,7 +2,7 @@ A hacker életérzés
 ------------------
 - http://blog.newrelic.com/2012/09/17/why-nerds-are-cool/
 
-!(http://i.imgur.com/Q8kV8.png)
+![](http://i.imgur.com/Q8kV8.png)
 
 Az adatmesterség
 ----------------
