@@ -6,15 +6,15 @@ Rajk, 2014/15 II. félév
 
 Instruktorok
 ------------
-Koren Miklós
-Zágoni Rita
-Divényi János
-Fekete Krisztián
+- Koren Miklós
+- Zágoni Rita
+- Divényi János
+- Fekete Krisztián
 
 Értékelés
 ---------
-Házi feladatok (rövid programozási feladatok minden héten)
-Kurzus végi beszámoló írása (Nem karaktert számolunk. 1-2 oldal szöveg a feladatról, program, néhány ábra)
+- Házi feladatok (rövid programozási feladatok minden héten)
+- Kurzus végi beszámoló írása (Nem karaktert számolunk. 1-2 oldal szöveg a feladatról, program, néhány ábra)
 
 Részletes tematika
 ------------------
@@ -26,7 +26,7 @@ Részletes tematika
  6. Adat írás/olvasás, egyszerű szöveg mint adathalmaz
  7. Web scraping, web alapok, html
  8. Parszolás, json adatstruktúra, reguláris kifejezések bevezető
- 9. Táblázat forma, csv, dataframe, relációs adatbázisok. Excel, mint táblázatkezelő UI.
-10. Adatmanipulálás pythonban: pandas I.
-11. Adatmanipulálás pythonban: pandas II.
+ 9. Táblázat forma, csv, dataframe, relációs adatbázisok. Excel, mint táblázatkezelő user interface
+10. Adatmanipulálás pythonban: pandas I
+11. Adatmanipulálás pythonban: pandas II
 12. Vizualizáció
