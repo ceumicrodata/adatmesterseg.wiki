@@ -27,6 +27,6 @@ Részletes tematika
  7. Web scraping, web alapok, html
  8. Parszolás, json adatstruktúra, reguláris kifejezések bevezető
  9. Táblázat forma, csv, dataframe, relációs adatbázisok. Excel, mint táblázatkezelő user interface
-10. Adatmanipulálás pythonban: pandas I
-11. Adatmanipulálás pythonban: pandas II
-12. Vizualizáció
+ 10. Adatmanipulálás pythonban: pandas I
+ 11. Adatmanipulálás pythonban: pandas II
+ 12. Vizualizáció
