@@ -4,7 +4,7 @@ ADATMESTERSÉG
 - Rajk, 2014/15 II. félév
 - 12*90 perc
 - Csütörtök 16.30, TIGY terem
-- [Facebook csoport](https://www.facebook.com/groups/22807522402)
+- [Facebook csoport](https://www.facebook.com/groups/228075224029402)
 
 Instruktorok
 ------------
