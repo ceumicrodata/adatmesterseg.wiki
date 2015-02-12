@@ -5,6 +5,7 @@ Python csomagok
 - Conda
 - https://pypi.python.org/pypi
 - github
+- https://gist.github.com/korenmiklos/7578ee6f913c68a7d16f
 
 Szövegfájlok
 ============
