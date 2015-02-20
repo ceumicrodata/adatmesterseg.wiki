@@ -22,9 +22,9 @@ Részletes tematika
 ------------------
  1. [Bemutatkozás, motiváció, környezet telepítése](Class1)
  2. [Parancssor használata, python bevezetés](Class2)
- 3. Alapvető program struktúrák I.: ciklusok, döntési logikák, függvények
+ 3. [Alapvető program struktúrák I.: ciklusok, döntési logikák, függvények](Class3)
  4. Alapvető program struktúrák II.: modulok, osztályok, csomagok
- 5. Változótípusok, alapvető műveletek
+ 5. Adattípusok, alapvető műveletek
  6. Adat írás/olvasás, egyszerű szöveg mint adathalmaz
  7. Web scraping, web alapok, html
  8. Parszolás, json adatstruktúra, reguláris kifejezések bevezető
@@ -36,3 +36,5 @@ Részletes tematika
 Házi feladatok
 --------------
 - [Első házifeladat](Assignment1)
+- [Második házifeladat](Assignment2)
+- [3. házifeladat](Assignment3)
