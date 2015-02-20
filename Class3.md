@@ -16,3 +16,5 @@ A következőkről volt szó
   - print
 
 az órán ezt a scriptet néztük: [class3.py](https://github.com/ceumicrodata/adatmesterseg/blob/master/code/class3.py)
+
+[házifeladat](../Assignment3)
