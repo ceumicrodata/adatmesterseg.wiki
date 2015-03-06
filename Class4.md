@@ -1,4 +1,4 @@
-- Házifeladat problémák (editor, TAB)
+- Házifeladat problémák (editor, TAB, változónevek)
 - [python docs](https://www.python.org/doc/), [PEP8](https://www.python.org/dev/peps/pep-0008/), [tutorial](https://docs.python.org/2/tutorial/index.html)
 - `list` - állapot, lista módosítása
 - "változók" - címkék adatokon
