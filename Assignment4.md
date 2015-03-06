@@ -13,7 +13,7 @@ A file tartalmazza a `new_matrix()` fv-t és a megoldásokat az alábbi feladato
 
 2. `print_matrix(matrix)`
 
-   - írj egy olyan függvényt, ami kiírja a mátrixot ismerős formában: számok soronként, oszloponként, a számok egyjegyűek, nem negatívok (= 1 karakter helyet foglalnak el).
+   - írj egy olyan függvényt, ami kiír egy tetszőleges dimenziójú mátrixot ismerős formában: számok soronként, oszloponként, a számok egyjegyűek, nem negatívok (vagyis pont 1 karakter helyet foglalnak el).
    - hívd is meg ezt a függvényt az első feladatbeli változóra
    
    pl. ilyen legyen a kiírás:
@@ -35,7 +35,7 @@ A file tartalmazza a `new_matrix()` fv-t és a megoldásokat az alábbi feladato
         [0, 1, 2, 3]
 
    de innen tovább kell dolgozni, hogy a fentiek valamelyike legyen - `[` `,` `]` karakterek nélkül!
-   (nézd meg a `print_matrix` fv-eket a [class4.py](https://github.com/ceumicrodata/adatmesterseg/blob/master/code/class4.py#L113)-ben, de valami ciklus kell majd)
+   (nézd meg a [`print_matrix` fv-eket](https://github.com/ceumicrodata/adatmesterseg/blob/master/code/class4.py#L113), de valami ciklus kell majd egy tetszőleges méretű mátrix kiírásához)
 
 3. `reversed(string)` (ismét)
 
