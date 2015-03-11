@@ -6,6 +6,8 @@ Ez az úgynevezett [typoglicemia](http://en.wikipedia.org/wiki/Typoglycemia).
 
 Mivel magyar nyelvű szöveget vársz, figyelj arra, hogy a [többjegyű mássalhangzók](http://helyesiras.mta.hu/helyesiras/default/akh#cim_fejezet1) (pl. `cs`, `dzs`) egy betűnek számítanak, és együtt kell maradniuk. A hosszú mássalhangzókkal (pl. `nny`) és régies írásmóddal (pl. `weöres`) ne törődj! Az ékezetes betűk miatt UTF-8 kódolásban van az input, és abban legyen az output is!
 
-A beolvasás és kiírás közti transzformációt a `typoglicemia()` függvény hajtsa végre (természetesen használhatsz további föggvényeket és osztályokat is). Ennek a működését a `typoglicemia_test.py` programmal tudod tesztelni. Ha lefuttatod a tesztprogramot, az alábbi üzenetet kell kapjad:
+A beolvasás és kiírás közti transzformációt a `typoglicemia()` függvény hajtsa végre (természetesen használhatsz további föggvényeket és osztályokat is). Ennek a működését a `test.py` programmal tudod tesztelni. Ha lefuttatod a tesztprogramot `python test.py`, az alábbi üzenetet kell kapjad:
 
 XXX
+
+A tesztelés arra is jó, hogy lásd, milyen feature hiányzik még a programból. Ha minden teszt jól lefut, kész vagy.
