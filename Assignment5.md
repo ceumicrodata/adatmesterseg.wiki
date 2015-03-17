@@ -8,6 +8,11 @@ Mivel magyar nyelvű szöveget vársz, figyelj arra, hogy a [többjegyű mással
 
 A beolvasás és kiírás közti transzformációt a `typoglicemia()` függvény hajtsa végre (természetesen használhatsz további föggvényeket és osztályokat is). Ennek a működését a `test.py` programmal tudod tesztelni. Ha lefuttatod a tesztprogramot `python test.py`, az alábbi üzenetet kell kapjad:
 
-XXX
+	.................
+	----------------------------------------------------------------------
+	Ran 17 tests in 0.003s
+
+	OK
+
 
 A tesztelés arra is jó, hogy lásd, milyen feature hiányzik még a programból. Ha minden teszt jól lefut, kész vagy.
