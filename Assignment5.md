@@ -16,3 +16,5 @@ A beolvasás és kiírás közti transzformációt a `typoglicemia()` függvény
 
 
 A tesztelés arra is jó, hogy lásd, milyen feature hiányzik még a programból. Ha minden teszt jól lefut, kész vagy.
+
+A test.py-t innen tudod letölteni: https://raw.githubusercontent.com/ceumicrodata/adatmesterseg/master/assignment/5/test.py
