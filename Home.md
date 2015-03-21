@@ -25,7 +25,7 @@ Részletes tematika
  3. Alapvető program struktúrák I.: ciklusok [(Class4)](Class4), döntési logikák, függvények [(Class3)](Class3)
  4. Alapvető program struktúrák II.: modulok, osztályok, csomagok
  5. [Adat írás/olvasás, egyszerű szöveg mint adathalmaz](Class5)
- 6. Adattípusok, alapvető műveletek
+ 6. [Adattípusok, alapvető műveletek](Class6)
  7. Web scraping, web alapok, html
  8. Parszolás, json adatstruktúra, reguláris kifejezések bevezető
  9. Táblázat forma, csv, dataframe, relációs adatbázisok. Excel, mint táblázatkezelő user interface
