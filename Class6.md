@@ -142,3 +142,6 @@ tool-oknál:
 - command line paraméterből
     `sys.argv`, ill. több tanulással az `argparse` modul
 - egy ismert nevű config file-ból
+
+
+# [Házi feladat](Assignment6)
