@@ -9,7 +9,9 @@ Web scraping
 - [`requests`, egy Python library](http://docs.python-requests.org/en/latest/user/quickstart/)
 
 3. Adatkinyerés
+---------------
 4. Adatmentés
+-------------
 
 Működő scraper példák
 =====================
