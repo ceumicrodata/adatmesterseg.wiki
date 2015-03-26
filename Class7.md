@@ -1,6 +1,6 @@
 Web scraping
 ============
-
+Próbáljunk meg információt kinyerni a [Közbeszerzési Értesítőből](http://ceumicrodata.github.io/regi.kozbeszerzes.hu/static/KEarchiv/index.html)!
 1. Felderítés
 -------------
 2. Letöltés
