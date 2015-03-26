@@ -20,3 +20,7 @@ A tesztelés arra is jó, hogy lásd, milyen feature hiányzik még a programbó
 A test.py-t innen tudod letölteni: https://raw.githubusercontent.com/ceumicrodata/adatmesterseg/master/assignment/5/test.py
 
 A megoldásokat továbbra is `VezetéknévKeresztnév.py` formában várjuk!  (ebben az esetben az elkészült `typoglicemia.py`-t átnevezve kell elküldenetek)
+
+Megoldás
+========
+https://gist.github.com/krisztianfekete//458e486d5d937246906e#file-typoglicemia-py
