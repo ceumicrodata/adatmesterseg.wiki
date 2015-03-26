@@ -48,3 +48,7 @@ https://github.com/ceumicrodata/adatmesterseg/blob/master/data/private-cities.tx
 Ez [innen](http://fee.org/freeman/detail/private-cities-101) lett kimásolva, a formázás elveszett a másolás közben.
 
 A szöveg az ismereteinket, nézeteinket nem feltétlenül tükrözi, adatnak használjuk.
+
+Megoldás
+========
+http://nbviewer.ipython.org/gist/krisztianfekete/458e486d5d937246906e/class6.ipynb
