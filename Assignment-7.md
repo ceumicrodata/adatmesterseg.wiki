@@ -7,9 +7,7 @@ pl.: szavazások egy adott napon http://www.parlament.hu/szavazasok-adott-idosza
 b. valasztas.hu  
 pl.: tavalyi országgyűlési választási eredmények választókerületenként  
 http://valasztas.hu/dyn/pv14/szavossz/hu/M01/T001/szkjkv_001.html  
-2. Nehezebb verzió: automatizálva tölts le több oldalt egy site-ról úgy, hogy felhasználod az URL-ek logikáját. Pl. megye, kerület/település, szavazókör  http://valasztas.hu/dyn/pv14/szavossz/hu/M01/T001/szkjkv_001.html  
-http://valasztas.hu/dyn/pv14/szavossz/hu/M01/T001/szkjkv_002.html    
-stb.
+2. Nehezebb verzió: automatizálva tölts le több oldalt egy site-ról úgy, hogy felhasználod az URL-ek logikáját.
 
 3. Installáld a következő modulokat  
 beautifulsoup4  
