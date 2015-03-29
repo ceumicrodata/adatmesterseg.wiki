@@ -14,6 +14,6 @@ beautifulsoup4
 unicodecsv  
 
 3. Olvasd el:  
-http://www.w3schools.com/html/html_intro.asp
+http://www.w3schools.com/html/html_intro.asp  
 Plusz a Basic, Elements, Attributes részeket, és a Tables elejét a Border Attribute szekcióig
 
