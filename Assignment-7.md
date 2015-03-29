@@ -7,7 +7,9 @@ pl.: szavazások egy adott napon http://www.parlament.hu/szavazasok-adott-idosza
 b. valasztas.hu  
 pl.: tavalyi országgyűlési választási eredmények választókerületenként  
 http://valasztas.hu/dyn/pv14/szavossz/hu/M01/T001/szkjkv_001.html  
-2. Nehezebb verzió: automatizálva tölts le több oldalt egy site-ról úgy, hogy felhasználod az URL-ek logikáját.
+2. Nehezebb verzió: automatizálva tölts le több oldalt egy site-ról úgy, hogy felhasználod az URL-ek logikáját.  
+pl.: korrupcióval kapcsolatos cikkek keresése más intervallumokra, találatok más keresőszóra  
+http://index.hu/24ora/?s=korrupci%C3%B3&tol=2010-01-01&ig=2015-03-29  
 
 3. Installáld a következő modulokat  
 beautifulsoup4  
