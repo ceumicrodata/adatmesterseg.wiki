@@ -3,7 +3,7 @@ ADATMESTERSÉG
 
 - Rajk, 2014/15 II. félév
 - 12*90 perc
-- Csütörtök 16.30, TIGY terem, (2015/03/12, 2015/03/19, 2015/03/26, 2015/04/02, 2015/04/16, 2015/04/23, 2015/04/30, 2015/05/07)
+- Csütörtök 16.30, TIGY terem, (2015/03/12, 2015/03/19, 2015/03/26, 2015/04/02, 2015/04/09, 2015/04/23, 2015/04/30, 2015/05/07)
 - [Facebook csoport](https://www.facebook.com/groups/228075224029402)
 
 Instruktorok
@@ -28,8 +28,8 @@ Részletes tematika
  6. [Adattípusok, alapvető műveletek](Class6)
  7. [Web scraping, web alapok, html](Class7)
  8. Parszolás, json adatstruktúra, reguláris kifejezések bevezető
- 9. Táblázat forma, csv, dataframe, relációs adatbázisok. Excel, mint táblázatkezelő user interface
- 10. Adatmanipulálás pythonban: pandas I
+ 9. Adatmanipulálás pythonban: pandas I
+ 10. Táblázat forma, csv, dataframe, relációs adatbázisok. Excel, mint táblázatkezelő user interface
  11. Adatmanipulálás pythonban: pandas II
  12. Vizualizáció
 
