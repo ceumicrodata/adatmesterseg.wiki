@@ -20,8 +20,8 @@ Instruktorok
 
 Részletes tematika
 ------------------
- 1. [Bemutatkozás, motiváció, környezet telepítése](Class1) (2015/03/12)
- 2. [Parancssor használata, python bevezetés](Class2)(2015/03/19)
+ 1. [Bemutatkozás, motiváció, környezet telepítése](Class1)
+ 2. [Parancssor használata, python bevezetés](Class2)
  3. Alapvető program struktúrák I.: ciklusok [(Class4)](Class4), döntési logikák, függvények [(Class3)](Class3)
  4. Alapvető program struktúrák II.: modulok, osztályok, csomagok
  5. [Adat írás/olvasás, egyszerű szöveg mint adathalmaz](Class5)
