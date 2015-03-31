@@ -26,12 +26,12 @@ Részletes tematika
  4. Alapvető program struktúrák II.: modulok, osztályok, csomagok
  5. [Adat írás/olvasás, egyszerű szöveg mint adathalmaz](Class5)
  6. [Adattípusok, alapvető műveletek](Class6)
- 7. [Web scraping, web alapok, html](Class7)
- 8. Parszolás, json adatstruktúra, reguláris kifejezések bevezető
- 9. Adatmanipulálás pythonban: pandas I
- 10. Táblázat forma, csv, dataframe, relációs adatbázisok. Excel, mint táblázatkezelő user interface
- 11. Adatmanipulálás pythonban: pandas II
- 12. Vizualizáció
+ 7. [Web scraping, web alapok, html](Class7) (2015/03/26)
+ 8. HTML parszolás (2015/04/02)
+ 9. Adatmanipulálás pythonban: pandas I (2015/04/09) 
+ 10. Táblázat forma, csv, dataframe, relációs adatbázisok. Excel, mint táblázatkezelő user interface (2015/04/23)
+ 11. Adatmanipulálás pythonban: pandas II (2015/04/30)
+ 12. Vizualizáció (2015/05/07)
 
 Házi feladatok
 --------------
