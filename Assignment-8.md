@@ -9,7 +9,7 @@
 3. könnyebb:  
 Keressétek meg a "A névjegyzékben és a mozgóurnát igénylő választópolgárok jegyzékében szereplő választópolgárok száma" és "Szavazóként megjelent választópolgárok száma" oszlopokat tartalmazó táblát. 
 
-4. nehezebb:
+4. nehezebb:  
 Nyerjétek ki ebből a táblából a számadatokat mindkét oszlopból. Az eredmények egy szótárba kerüljenek, a kulcs az oszlop valamilyen azonosítója (pl. 'jegyzekben', 'megjelent'), az érték pedig a hozzá tartozó adat legyen.
 Emlékeztetőül a táblázatokban használt tagekhez (sorok, cellák): http://www.htmlite.com/lite012.php
 
