@@ -47,7 +47,7 @@ Példa:
             szavazokor += 1
         return data
 
-**3** Írd ki az összes eredményt egy csv-be.
+**3** Írd ki az összes eredményt egy csv-be. (El fog tartani egy darabig, amíg leszedi az oldalakat.)
 
 ### Linkek megkeresése egy oldalon
 
