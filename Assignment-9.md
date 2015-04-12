@@ -1,6 +1,6 @@
 
 ***
-valasztas.hu parszolásának befejezése
+### Valasztas.hu parszolásának befejezése
 
 Szükséged lesz az eddig megírt build_url, get_page, get_all_szavazokor, get_all_telepules, get_all_megye, get_parteredmenyek függvényekre.
 
@@ -49,7 +49,7 @@ Példa:
 
 3 Írd ki az összes eredményt egy csv-be.
 
-Linkek megkeresése egy oldalon
+### Linkek megkeresése egy oldalon
 
 4 A http://index.hu/24ora keresőjében keress rá a 'snowden' kifejezésre, és scrapeld le az eredményt. Ebből a html-ből gyűjtsd ki azokat a linkeket, amik egy találati cikkre mutatnak. (Link: 'a' tag. A BeautifulSoup dokumentáció (http://www.crummy.com/software/BeautifulSoup/bs4/doc/) elején találsz egy konkrét példát arra, hogyan lehet ezekből megkapni az URL-t, vagyis  a 'href' tulajdonságot.) (Hint: a keresési találatok több módon is megkülönböztethetőek az oldal többi elemétől, például az őket tartalmazó elem id-ja 'talalatok', és mindegyik 'article'.) 
 
