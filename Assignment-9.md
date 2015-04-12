@@ -34,6 +34,17 @@ Segítségképp felhasználható az alábbi kód, amit a megadott helyeken ki ke
                         writer.writerow(result)
 
 2 Módosítsd a megyéket, településeket és szavazóköröket lekérő függvényeket úgy, hogy mind a 21 megyekódon és az összes település,- és szavazókör-kódon végigmenjen. 
+Példa:  
+    def get_all_szavazokor(megye, telepules):
+        data = {}
+        szavazokor = 1
+        while True:
+            document = get_page(megye, telepules, szavazokor)
+            if not document:
+                break
+            data[szavazokor] = document
+            szavazokor += 1
+        return data
 
 3 Írd ki az összes eredményt egy csv-be.
 
