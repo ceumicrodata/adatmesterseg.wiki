@@ -53,6 +53,6 @@ Példa:
 
 **4** A http://index.hu/24ora keresőjében keress rá a 'snowden' kifejezésre, és scrapeld le az eredményt. Ebből a html-ből gyűjtsd ki azokat a linkeket, amik egy találati cikkre mutatnak. (Link: 'a' tag. A BeautifulSoup dokumentáció (http://www.crummy.com/software/BeautifulSoup/bs4/doc/) elején találsz egy konkrét példát arra, hogyan lehet ezekből megkapni az URL-t, vagyis  a 'href' tulajdonságot.) (Hint: a keresési találatok több módon is megkülönböztethetőek az oldal többi elemétől, például az őket tartalmazó elem id-ja 'talalatok', és mindegyik 'article'.) 
 
-**5** Menj végig az összes találati linken, és töltsd le a cikk html-jét. 
+**5** Menj végig az összes találati linken, és töltsd le az egyes cikkek html-jét. 
 
 **+1** A html-ből nyerd ki a cikk szövegét.
