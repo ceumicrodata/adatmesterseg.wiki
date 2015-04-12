@@ -9,24 +9,24 @@ Szükséged lesz az eddig megírt build_url, get_page, get_all_szavazokor, get_a
 Segítségképp felhasználható az alábbi kód, amit a megadott helyeken ki kell egészíteni. A unicodecsv modult külön kell installálni.
 
 
-def create_csv():
-    # ezek lesznek a csv oszlopnevei
-    keys = ['megye', 'telepules', 'szavazokor', 'part', 'szavazat']
-
-    writer = unicodecsv.DictWriter(open('part_szavazat.csv', 'a'), fieldnames=keys)
-
-    # kiírja a csv fejlécét, az oszlopneveket
-    writer.writeheader()
-    data = get_all_megye()
-    for megye in data.keys():
-        for telepules in data[megye].keys():
-            ------------------------------------
-                results = ------------------------
-                for result in results:
-                    result['megye'] = megye
-                    -------------------------
-                    -------------------------
-                    writer.writerow(result)
+    def create_csv():
+         # ezek lesznek a csv oszlopnevei
+        keys = ['megye', 'telepules', 'szavazokor', 'part', 'szavazat']
+    
+        writer = unicodecsv.DictWriter(open('part_szavazat.csv', 'a'), fieldnames=keys)
+    
+        # kiírja a csv fejlécét, az oszlopneveket
+        writer.writeheader()
+        data = get_all_megye()
+        for megye in data.keys():
+            for telepules in data[megye].keys():
+                ------------------------------------
+                    results = ------------------------
+                    for result in results:
+                        result['megye'] = megye
+                        -------------------------
+                        -------------------------
+                        writer.writerow(result)
 
 
 2. Módosítsd a megyéket, településeket és szavazóköröket lekérő függvényeket úgy, hogy mind a 21 megyekódon és az összes település,- és szavazókör-kódon végigmenjen. 
