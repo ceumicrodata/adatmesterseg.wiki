@@ -33,7 +33,7 @@ Segítségképp felhasználható az alábbi kód, amit a megadott helyeken ki ke
                         -------------------------
                         writer.writerow(result)
 
-**2** Módosítsd a megyéket, településeket és szavazóköröket lekérő függvényeket úgy, hogy mind a 21 megyekódon és az összes település,- és szavazókör-kódon végigmenjen. 
+**2** Módosítsd a megyéket, településeket és szavazóköröket lekérő függvényeket úgy, hogy mind a 20 megyekódon és az összes település,- és szavazókör-kódon végigmenjen. 
 Példa:  
 
     def get_all_szavazokor(megye, telepules):
