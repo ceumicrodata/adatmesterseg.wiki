@@ -29,7 +29,7 @@ Részletes tematika
  7. [Web scraping, web alapok, html](Class7) (2015/03/26)
  8. HTML parszolás (2015/04/02)
  9. HTML parszolás II.  (2015/04/09) 
- 10. Táblázat forma, csv, dataframe, relációs adatbázisok. Excel, mint táblázatkezelő user interface (2015/04/23)
+ 10. [Táblázat forma, csv, dataframe, relációs adatbázisok. Excel, mint táblázatkezelő user interface](Class10) (2015/04/23)
  11. Adatmanipulálás pythonban: pandas (2015/04/30)
  12. Vizualizáció (2015/05/07)
 
