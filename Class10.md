@@ -21,7 +21,7 @@ Jó példa: https://docs.google.com/spreadsheets/d/1Vdxi6a-hjxAzR0moSVm-J9iGOxqS
 
 Közepesen jó példa: https://docs.google.com/spreadsheets/d/1Wf_dAUKg7jjwExax52gs4du4VrylC8IrHVHUSxi5Alg/edit?usp=sharing
 
-Rossz példa: 
+Rossz példa: https://docs.google.com/spreadsheets/d/1foJGF3AN1cXFypDFvF8bw-he3CA58SrHxWLrrc4sLao/edit#gid=1628735817
 
 # A táblázat mint adattárolási mód
 
