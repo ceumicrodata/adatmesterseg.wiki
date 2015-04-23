@@ -17,6 +17,12 @@ Statisztikai elemzéshez a leggyakrabban használt adatstruktúra.
 
 # A táblázat mint user interface
 
+Jó példa: https://docs.google.com/spreadsheets/d/1Vdxi6a-hjxAzR0moSVm-J9iGOxqScdJLJ-4z06mYFhY/edit?usp=sharing
+
+Közepesen jó példa: https://docs.google.com/spreadsheets/d/1Wf_dAUKg7jjwExax52gs4du4VrylC8IrHVHUSxi5Alg/edit?usp=sharing
+
+Rossz példa: 
+
 # A táblázat mint adattárolási mód
 
 - `xls`: Ha lehet, ne.
@@ -24,3 +30,5 @@ Statisztikai elemzéshez a leggyakrabban használt adatstruktúra.
 - `dta`: Benne van a séma is, de csak a Stata tudja olvasni.
 - nagy adattáblák (pl. HDF)
 - relációs adatbázisok
+
+https://gist.github.com/korenmiklos/ce005ca8bf34363dbb0d
