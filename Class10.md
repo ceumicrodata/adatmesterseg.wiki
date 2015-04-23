@@ -18,6 +18,10 @@ Statisztikai elemzéshez a leggyakrabban használt adatstruktúra.
 Gyakran használt műveletek:
 - sorok kiválasztása (`filter`, `where`, `if`)
 - oszlopok kiválasztása (`select`, `drop`, `keep`)
+- soronkénti műveletek (`gen`)
+- aggregálás (`sum`)
+- csoportosítás (`collapse`)
+- más táblákkal kapcsolás (`join`, `merge`, `append`)
 
 # A táblázat mint user interface
 
