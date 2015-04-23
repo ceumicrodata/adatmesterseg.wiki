@@ -15,6 +15,10 @@ Statisztikai elemzéshez a leggyakrabban használt adatstruktúra.
 \hat \beta = (X'X)^{-1}X'Y
 ```
 
+Gyakran használt műveletek:
+- sorok kiválasztása (`filter`, `where`, `if`)
+- oszlopok kiválasztása (`select`, `drop`, `keep`)
+
 # A táblázat mint user interface
 
 Jó példa: https://docs.google.com/spreadsheets/d/1Vdxi6a-hjxAzR0moSVm-J9iGOxqScdJLJ-4z06mYFhY/edit?usp=sharing
