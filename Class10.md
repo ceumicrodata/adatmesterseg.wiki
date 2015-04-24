@@ -1,3 +1,5 @@
+Az [órán bemutatott kód](http://nbviewer.ipython.org/gist/korenmiklos/a86ed47e366774da484b).
+
 # A táblázat mint adatstruktúra
 
 http://en.wikipedia.org/wiki/Table_%28database%29
