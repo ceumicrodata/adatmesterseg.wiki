@@ -35,6 +35,13 @@ Részletes tematika
 
 Házi feladatok
 --------------
-- [Első házifeladat](Assignment1)
-- [Második házifeladat](Assignment2)
+- [1. házifeladat](Assignment1)
+- [2. házifeladat](Assignment2)
 - [3. házifeladat](Assignment3)
+- [4. házifeladat](Assignment4)
+- [5. házifeladat](Assignment5)
+- [6. házifeladat](Assignment6)
+- [7. házifeladat](Assignment7)
+- [8. házifeladat](Assignment8)
+- [9. házifeladat](Assignment9)
+- [10. házifeladat](Assignment10)
