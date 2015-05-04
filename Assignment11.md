@@ -1,6 +1,8 @@
+A [tisztított adatot](https://github.com/ceumicrodata/adatmesterseg/blob/master/data/result_part.csv) használd a feladatokhoz.
+
 1. Az órán megbeszélt feladat: az egyes pártok megyénként a megyében leadott összes szavazat hány százalékát kapták.
 
-2. Órán létrehoztunk egy olyan táblát, amely a szavazatokat megye és párt szerint átlagát megye és párt szerint mutatta, az oszlopokban a pártnevekkel. Ez sok hiányzó értéket tartalmaz. Töltsd ki a hiányzó értékeket az egyes pártokra leadott szavazatok átlagával. Ezt módszert nem tanultuk, a pandas dokumentációban kell megkeresned.
+2. Órán létrehoztunk egy olyan táblát, amely a szavazatokat megye és párt szerint átlagát megye és párt szerint mutatta, az oszlopokban a pártnevekkel. Ez sok hiányzó értéket (missing data) tartalmaz. Töltsd ki a hiányzó értékeket az egyes pártokra leadott szavazatok átlagával. Ezt módszert nem tanultuk, a pandas dokumentációban kell megkeresned.
 
 3. Készítsd el ugyanezt a táblát medián értékkel, a hiányzóakat itt is kitöltve.
 
