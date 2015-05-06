@@ -16,3 +16,14 @@ Számtalan python csomag létezik vizualizációs célra, s azok is folyamatosan
 ```python
     import matplotlib.pyplot as plt
 ```
+
+### Egyszerű példa
+
+```python
+    plt.plot([1, 2, 3, 5], label='my line')
+    plt.ylabel('some random numbers')
+    plt.title('My first python graph')
+    plt.grid(True)
+    plt.legend(loc='upper left')
+    plt.show()
+```
