@@ -60,8 +60,8 @@ Ezután az ábrázolás már egyszerű (a változatosság kedvéért kék szagga
 
 ```python
     plt.plot(x, y, 'b--')
+    plt.savefig('complicated-function.png')    
     plt.show()
-    plt.savefig('complicated-function.png')
 ```
 
 ### Használat a gyakorlatban II: Adatvizualizálás
