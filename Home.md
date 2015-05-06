@@ -31,7 +31,7 @@ Részletes tematika
  9. HTML parszolás II.  (2015/04/09) 
  10. [Táblázat forma, csv, dataframe, relációs adatbázisok. Excel, mint táblázatkezelő user interface](Class10) (2015/04/23)
  11. Adatmanipulálás pythonban: pandas (2015/04/30)
- 12. Vizualizáció (2015/05/07)
+ 12. [Vizualizáció](Class12) (2015/05/07)
 
 Házi feladatok
 --------------
