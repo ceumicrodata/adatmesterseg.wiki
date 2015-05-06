@@ -27,3 +27,37 @@ Számtalan python csomag létezik vizualizációs célra, s azok is folyamatosan
     plt.legend(loc='upper left')
     plt.show()
 ```
+
+A python automatikusan hozzáadja az x tengelyt, aminek a default értéke `range(len(y))`, tehát a példában `[0, 1, 2, 3]`.
+
+
+### Használat a gyakorlatban I: függvény-ábrázolás
+
+Tegyük fel, hogy szeretnénk egy bonyolultabb függvényt ábrázolni, de lusták vagyunk kiszámolni az első és második deriváltakat. Mondjuk legyen a függvény a következő:
+
+$x^4 - 367 x^3 + 1800 x^2 - 789 x + 654$
+
+Ennek ábrázolásához először határozzunk meg egy értelmezési tartományt, amelyre a függvényt ábrázolni szeretnénk:
+
+```python
+   x = range(-100, 100)
+```
+
+Írjuk meg a függvényt:
+
+```python
+    def my_complicated_function(x):
+        return i**4 - 367*i**3 + 1800*i**2 - 789*i + 654
+```
+
+Képezzük a függvényértékeket az értelmezési tartományon. Mivel egy listára van szükségünk, miközben a függvényünk egyes elemeken működik, használjuk a list comprehensiont.
+
+```pyton
+    y = [my_complicated_function(i) for i in x]
+```
+
+Ezután az ábrázolás már egyszerű (a változatosság kedvéért kék szaggatott vonalat használunk):
+
+```python
+    plt.plot(x, y, 'b--')
+    plt.show()
