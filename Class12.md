@@ -35,8 +35,6 @@ A python automatikusan hozzáadja az x tengelyt, aminek a default értéke `rang
 
 Tegyük fel, hogy szeretnénk egy bonyolultabb függvényt ábrázolni, de lusták vagyunk kiszámolni az első és második deriváltakat. Mondjuk legyen a függvény a következő:
 
-    x^4 - 367 x^3 + 1800 x^2 - 789 x + 654
-
 ![](http://mathurl.com/nu68qhw.png)
 
 Ennek ábrázolásához először határozzunk meg egy értelmezési tartományt, amelyre a függvényt ábrázolni szeretnénk:
@@ -58,8 +56,30 @@ Képezzük a függvényértékeket az értelmezési tartományon. Mivel egy list
     y = [my_complicated_function(i) for i in x]
 ```
 
-Ezután az ábrázolás már egyszerű (a változatosság kedvéért kék szaggatott vonalat használunk):
+Ezután az ábrázolás már egyszerű (a változatosság kedvéért kék szaggatott vonalat használunk). A kapott grafikont el is menthetjük.
 
 ```python
     plt.plot(x, y, 'b--')
     plt.show()
+    plt.savefig('complicated-function.png')
+```
+
+### Használat a gyakorlatban II: Adatvizualizálás
+
+Nagyon egyszerű a pandas dataframe-ek adatainak matplotlibbel történő ábrázolása. Vegyük például egy szavazókör eredményeit:
+
+```python
+    df = pandas.read_csv('../data/result_part.csv')
+    restricted_df = df[df.megye == 1][df.telepules == 1][df.szavazokor == 1]
+    restricted_df.plot()
+    plt.show()
+```
+
+Vagy kicsit jobban kontrollálva az outputot:
+
+```python
+    restricted_df.plot(kind='bar', x='part', y='szavazat', legend=False)
+    plt.show()
+```
+
+További referencia például [itt](http://pandas.pydata.org/pandas-docs/stable/visualization.html).
