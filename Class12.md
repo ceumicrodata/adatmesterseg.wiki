@@ -37,7 +37,7 @@ Tegyük fel, hogy szeretnénk egy bonyolultabb függvényt ábrázolni, de lust�
 
     x^4 - 367 x^3 + 1800 x^2 - 789 x + 654
 
-[!image](http://mathurl.com/nu68qhw.png)
+![](http://mathurl.com/nu68qhw.png)
 
 Ennek ábrázolásához először határozzunk meg egy értelmezési tartományt, amelyre a függvényt ábrázolni szeretnénk:
 
