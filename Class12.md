@@ -12,7 +12,7 @@ Szinte önálló tudományággá nőtte ki magát, most csak nagyon bevezető sz
 
 Számtalan python csomag létezik vizualizációs célra, s azok is folyamatosan fejlődnek. Mi csak a legelterjedtebbel foglalkozunk, ami a [matplotlib](http://matplotlib.org/index.html). A `matplotlib` csomagnak is csak egy részét, a `pyplot`-ot használjuk majd, amelynek szintaktikája nagyon hasonlít a MATLAB-éhoz.
 
-<!-- language: lang-python -->
-```
+
+```python
     import matplotlib.pyplot as plt
 ```
