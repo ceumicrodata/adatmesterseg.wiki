@@ -35,7 +35,9 @@ A python automatikusan hozzáadja az x tengelyt, aminek a default értéke `rang
 
 Tegyük fel, hogy szeretnénk egy bonyolultabb függvényt ábrázolni, de lusták vagyunk kiszámolni az első és második deriváltakat. Mondjuk legyen a függvény a következő:
 
-$x^4 - 367 x^3 + 1800 x^2 - 789 x + 654$
+```math
+    x^4 - 367 x^3 + 1800 x^2 - 789 x + 654
+```
 
 Ennek ábrázolásához először határozzunk meg egy értelmezési tartományt, amelyre a függvényt ábrázolni szeretnénk:
 
