@@ -7,6 +7,7 @@ Szinte önálló tudományággá nőtte ki magát, most csak nagyon bevezető sz
 * [An Economist's Guide for Visualizing Data](https://www.aeaweb.org/articles.php?doi=10.1257/jep.28.1.209)
 * [Yau, Nathan: Data Points](http://flowingdata.com/data-points/)
 * Blogok, pl. [FlowingData](http://flowingdata.com/), [Information is Beautiful](http://www.informationisbeautiful.net/), [Junk Charts](http://junkcharts.typepad.com/)
+* Egy példa [slope chartra](https://github.com/ceumicrodata/adatmesterseg/blob/master/exhibits/figure2-combined.pdf)
 
 ## Python
 
