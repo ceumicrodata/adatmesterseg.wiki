@@ -1,4 +1,4 @@
-Az órán bemutatott [kód](https://github.com/ceumicrodata/adatmesterseg/tree/master/code/class12.py).
+Az órán bemutatott [kód](https://github.com/ceumicrodata/adatmesterseg/tree/master/code/class12.py) (néhány olyan példával kiegészítve, amelyekre a kedves hölgy miatt már nem jutott idő).
 
 # Vizualizáció
 
