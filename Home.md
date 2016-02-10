@@ -1,17 +1,15 @@
 ADATMESTERSÉG
 =============
 
-- Rajk, 2014/15 II. félév
+- Rajk, 2015/16 II. félév
 - 12*90 perc
-- Csütörtök 16.30, TIGY terem, (2015/03/12, 2015/03/19, 2015/03/26, 2015/04/02, 2015/04/09, 2015/04/23, 2015/04/30, 2015/05/07)
-- [Facebook csoport](https://www.facebook.com/groups/228075224029402)
+- Csütörtök 15.30. Terem TBA.
 
 Instruktorok
 ------------
+- Fekete Krisztián
 - Koren Miklós
 - Zágoni Rita
-- Divényi János
-- Fekete Krisztián
 
 Értékelés
 ---------
